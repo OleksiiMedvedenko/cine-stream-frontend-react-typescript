@@ -1,0 +1,17 @@
+/* global.css */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 100%;
+    background-color: inherit; /* Inherit background from theme */
+  }
+  
+  #root {
+    height: 100%; /* Ensure the root div takes full height */
+  }
+  
+  * {
+    box-sizing: border-box; /* Ensures padding and borders do not affect element width */
+  }
+  
